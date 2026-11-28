@@ -1,0 +1,70 @@
+{
+  "category": "hexcasting:patterns/spells",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:structure_block"
+  },
+  "id": "hexcasting:patterns/spells/hexstruction_structure_spells",
+  "name": "hexstruction.book.patterns.spells",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexstruction:save_structure",
+      "input": "guide.hexstruction.patterns.spells.structure_spells.0.input",
+      "op_id": "hexstruction:save_structure",
+      "output": "guide.hexstruction.patterns.spells.structure_spells.0.output",
+      "text": "guide.hexstruction.patterns.spells.structure_spells.0.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexstruction:load_structure",
+      "input": "guide.hexstruction.patterns.spells.structure_spells.1.input",
+      "op_id": "hexstruction:load_structure",
+      "output": "",
+      "text": "guide.hexstruction.patterns.spells.structure_spells.1.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexstruction:display_structure",
+      "input": "guide.hexstruction.patterns.spells.structure_spells.2.input",
+      "op_id": "hexstruction:display_structure",
+      "output": "",
+      "text": "guide.hexstruction.patterns.spells.structure_spells.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_3",
+      "text": "guide.hexstruction.patterns.spells.structure_spells.3.text",
+      "title": "",
+      "type": "modonomicon:text"
+    }
+  ],
+  "sort_number": 30,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

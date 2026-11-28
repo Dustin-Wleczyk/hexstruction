@@ -1,0 +1,35 @@
+plugins { id 'hex.acceptance' }
+version='1.3.1+26.3.1'
+apply from: rootProject.file('gradle/json-resources.gradle')
+repositories { maven { url='https://maven.architectury.dev/' }; maven { url='https://www.cursemaven.com' } }
+dependencies { api 'dev.architectury:architectury-neoforge:22.0.5'; api 'curse.maven:cloth-config-348521:8952995' }
+
+evaluationDependsOn('common')
+def commonSources = project('common').sourceSets.main
+sourceSets.main {
+    java.setSrcDirs(['neoforge/src/main/java'])
+    kotlin.setSrcDirs(['neoforge/src/main/kotlin'])
+    resources.setSrcDirs(['common/src/main/resources', 'neoforge/src/main/resources'])
+}
+tasks.named('compileKotlin') {
+    compilerOptions.moduleName = 'hexstruction-platform'
+}
+dependencies {
+    compileOnly project('common')
+}
+neoForge.mods.named('hexstruction') { sourceSet commonSources }
+tasks.named('jar', Jar) {
+    from commonSources.output.classesDirs
+    duplicatesStrategy = DuplicatesStrategy.FAIL
+}
+tasks.named('runAcceptanceServer') {
+    classpathProvider.setFrom(configurations.runtimeClasspath)
+}
+
+tasks.named('compileKotlin') {
+    source(sourceSets.main.java)
+}
+
+neoForge.accessTransformers = files('neoforge/src/main/resources/META-INF/accesstransformer.cfg')
+
+apply from: rootProject.file('gradle/guide-overlay.gradle')

@@ -1,0 +1,196 @@
+{
+  "category": "hexcasting:patterns",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:structure_block"
+  },
+  "id": "hexcasting:patterns/hexstruction_structures",
+  "name": "hexstruction.book.patterns.actions.structures",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.hexstruction.patterns.structures.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "text": "guide.hexstruction.patterns.structures.1.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexstruction:mirror_front_back",
+      "input": "guide.hexstruction.patterns.structures.2.input",
+      "op_id": "hexstruction:mirror_front_back",
+      "output": "guide.hexstruction.patterns.structures.2.output",
+      "text": "guide.hexstruction.patterns.structures.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexstruction:mirror_left_right",
+      "input": "guide.hexstruction.patterns.structures.3.input",
+      "op_id": "hexstruction:mirror_left_right",
+      "output": "guide.hexstruction.patterns.structures.3.output",
+      "text": "guide.hexstruction.patterns.structures.3.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexstruction:mirror_vertical",
+      "input": "guide.hexstruction.patterns.structures.4.input",
+      "op_id": "hexstruction:mirror_vertical",
+      "output": "guide.hexstruction.patterns.structures.4.output",
+      "text": "guide.hexstruction.patterns.structures.4.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexstruction:rotate_clockwise",
+      "input": "guide.hexstruction.patterns.structures.5.input",
+      "op_id": "hexstruction:rotate_clockwise",
+      "output": "guide.hexstruction.patterns.structures.5.output",
+      "text": "guide.hexstruction.patterns.structures.5.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexstruction:rotate_counterclockwise",
+      "input": "guide.hexstruction.patterns.structures.6.input",
+      "op_id": "hexstruction:rotate_counterclockwise",
+      "output": "guide.hexstruction.patterns.structures.6.output",
+      "text": "guide.hexstruction.patterns.structures.6.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexstruction:rotate_clockwise_x",
+      "input": "guide.hexstruction.patterns.structures.7.input",
+      "op_id": "hexstruction:rotate_clockwise_x",
+      "output": "guide.hexstruction.patterns.structures.7.output",
+      "text": "guide.hexstruction.patterns.structures.7.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexstruction:rotate_counterclockwise_x",
+      "input": "guide.hexstruction.patterns.structures.8.input",
+      "op_id": "hexstruction:rotate_counterclockwise_x",
+      "output": "guide.hexstruction.patterns.structures.8.output",
+      "text": "guide.hexstruction.patterns.structures.8.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexstruction:rotate_clockwise_z",
+      "input": "guide.hexstruction.patterns.structures.9.input",
+      "op_id": "hexstruction:rotate_clockwise_z",
+      "output": "guide.hexstruction.patterns.structures.9.output",
+      "text": "guide.hexstruction.patterns.structures.9.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexstruction:rotate_counterclockwise_z",
+      "input": "guide.hexstruction.patterns.structures.10.input",
+      "op_id": "hexstruction:rotate_counterclockwise_z",
+      "output": "guide.hexstruction.patterns.structures.10.output",
+      "text": "guide.hexstruction.patterns.structures.10.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexstruction:bounding_box",
+      "input": "guide.hexstruction.patterns.structures.11.input",
+      "op_id": "hexstruction:bounding_box",
+      "output": "guide.hexstruction.patterns.structures.11.output",
+      "text": "guide.hexstruction.patterns.structures.11.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexstruction:transformations",
+      "input": "guide.hexstruction.patterns.structures.12.input",
+      "op_id": "hexstruction:transformations",
+      "output": "guide.hexstruction.patterns.structures.12.output",
+      "text": "guide.hexstruction.patterns.structures.12.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_13",
+      "text": "guide.hexstruction.patterns.structures.13.text",
+      "title": "",
+      "type": "modonomicon:text"
+    }
+  ],
+  "sort_number": 30,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

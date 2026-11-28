@@ -1,0 +1,17 @@
+{
+  "upstream": "https://github.com/PetersonE1/hexstruction.git",
+  "pinned_revision": "1501b2936c4ea83047284a022ecd2433d4b3a16c",
+  "original_notice_files": {
+    "LICENSE": "107322784ffd8ddd2b9dd302f3c352a8f7506a3141deaa4907ccd93decbe4efe"
+  },
+  "target": {
+    "minecraft": "26.3",
+    "neoforge": "26.3.0.98",
+    "java": 25
+  },
+  "reference_rc3_jar": "hexstruction-1.3.1+26.3.1.dev.sha256-2f797a622405.jar",
+  "reference_rc3_sha256": "2f797a6224052b849c7f18f6920543a98f64c280fa46e95d2c45f242f762938c",
+  "upstream_author_attribution": "PetersonE1 (2025)",
+  "locked_input_manifest": "dependency-lock.json",
+  "additional_packaged_notices": []
+}

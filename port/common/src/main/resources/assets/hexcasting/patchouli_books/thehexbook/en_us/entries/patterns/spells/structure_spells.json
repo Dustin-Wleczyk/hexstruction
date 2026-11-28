@@ -1,0 +1,37 @@
+{
+  "name": "hexstruction.book.patterns.spells",
+  "icon": "minecraft:structure_block",
+  "category": "hexcasting:patterns/spells",
+  "sortnum": 30,
+  "advancement": "hexcasting:root",
+  "pages": [
+    {
+      "type": "hexcasting:pattern",
+      "op_id": "hexstruction:save_structure",
+      "anchor": "hexstruction:save_structure",
+      "input": "vec, vec",
+      "output": "structure",
+      "text": "hexstruction.book.patterns.spells.save_structure"
+    },
+    {
+      "type": "hexcasting:pattern",
+      "op_id": "hexstruction:load_structure",
+      "anchor": "hexstruction:load_structure",
+      "input": "vec, structure",
+      "output": "",
+      "text": "hexstruction.book.patterns.spells.load_structure"
+    },
+    {
+      "type": "hexcasting:pattern",
+      "op_id": "hexstruction:display_structure",
+      "anchor": "hexstruction:display_structure",
+      "input": "vec, structure, num",
+      "output": "",
+      "text": "hexstruction.book.patterns.spells.display_structure.0"
+    },
+    {
+      "type": "patchouli:text",
+      "text":"hexstruction.book.patterns.spells.display_structure.1"
+    }
+  ]
+}
