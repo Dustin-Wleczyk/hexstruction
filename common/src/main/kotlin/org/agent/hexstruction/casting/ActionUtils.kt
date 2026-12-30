@@ -47,7 +47,7 @@ fun List<Iota>.getStructureSettings(idx: Int, argc: Int = 0): ExtendedStructureP
 fun List<Iota>.getStructureNBT(idx: Int, argc: Int = 0, world: Level): CompoundTag {
     val x = this.getOrElse(idx) { throw MishapNotEnoughArgs(idx + 1, this.size) }
     if (x is StructureIota) {
-        val structureNBT = StructureManager.GetStructure(world, x.uuid)
+        val structureNBT = StructureAccess.storage.get(world, x.uuid)
         if (structureNBT == null) {
             throw MishapInvalidIota(x, if (argc == 0) idx else argc - (idx + 1), "hexstruction.iota.structure.mishap.empty".asTranslatedComponent)
         }
@@ -67,7 +67,7 @@ fun getBoundingBox(structureNBT: CompoundTag): BoundingBox {
     var maxY = 0
     var maxZ = 0
 
-    val blocks = structureNBT.getList("blocks", 10)
+    val blocks = structureNBT.getListOrEmpty("blocks")
     for (tag in blocks) {
         val blockInts = (tag as CompoundTag).get("pos") as ListTag
         val x = blockInts[0].asInt
